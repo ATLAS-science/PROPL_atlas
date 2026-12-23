@@ -1,0 +1,5 @@
+# One row per edition of PROPL. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2024	1	popl	January 20, 2024	London, UK	https://popl24.sigplan.org/home/propl-2024
+2	2025	2	splash	October 13, 2025	Singapore	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+3	2026	3	pldi	June 15, 2026	Boulder, CO, USA	https://pldi26.sigplan.org/home/propl-2026

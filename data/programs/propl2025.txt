@@ -1,0 +1,20 @@
+# PROPL 2025 (2nd PROPL), held with SPLASH 2025
+# source: https://conf.researchr.org/home/icfp-splash-2025/propl-2025 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Anil Madhavapeddy {Anil Madhavapeddy Dblpdcxbfci} [organizer]; Dominic Orchard {Dominic Orchard Dblpbcxhgad} [organizer]
+@session Programme | 
+@talk Programming Opportunities for the Global Biodiversity Observation Network | Jean-Michel Lord; Jamie M. Kass; Andrew Gonzalez {Andrew Gonzalez Dblpdegxhhjf}; Michael Dales {Michael Dales Dblpbifxhehd}; Anil Madhavapeddy {Anil Madhavapeddy Dblpdcxbfci}
+Bridging Disciplinary Gaps in Climate Research Through Programming Accessibility and Interdisciplinary Collaboration | Cristian Urlea {Cristian Urlea Dblpcdgxejbh}; Ana Denisa Urlea; Wim Vanderbauwhede {Wim Vanderbauwhede Dblpbbxcibf}; Adriana Laura Voinea {Adriana Laura Voinea Dblpdiexcdfh}; Syed Waqar Nabi {Syed Waqar Nabi Dblpccxgicc}
+@talk Precision Action Towards Climate and Health (PATCH) | Angela Chaudhuri; Nitish Kumar Venkatesan; Prerakkumar Mukeshkumar Shah; Sabhimanvi Dua
+GPU-accelerated Hydrology Algorithms for On-prem Computation: Flow accumulation, Drainage lines, Watershed delineation, Runoff simulation | Rahul Kumar {Rahul Kumar Dblpjcxfaibyc}; Vatsal Jingar {Vatsal Jingar Dblpdiexchja}; Abhilash Jindal {Abhilash Jindal Dblpeexbagad}; Aaditeshwar Seth {Aaditeshwar Seth Dblpbdxbcih}
+@talk Authoring Tools for Transparent Climate Reporting | Roly Perera {Roly Perera Dblpchxcgfb}; Joe Bond; Cristina David {Cristina David Dblpabxdiea}; Andrew McNutt; Alfonso Piscitelli {Alfonso Piscitelli Dblpdhhxgecb}
+@talk What we talk about when we talk about scientific programming | Patrick Ferris {Patrick Ferris Dblpcedxbjbh}
+A FAIR Case for a Live Computational Commons | Cyrus Omar {Cyrus Omar Dblpcbxedgc}; Michael Coblenz {Michael Coblenz Dblphexdiff}; Anil Madhavapeddy {Anil Madhavapeddy Dblpdcxbfci}
+Towards Modelling and Verification of Coupler Behaviour in Climate Models | Chinmayi Prabhu Baramashetru {Chinmayi Prabhu Baramashetru Dblpdcbxfjic}; Dominic Orchard {Dominic Orchard Dblpbcxhgad}
+@talk Challenges in Practice: Building a Usable Library for Planetary-Scale Embeddings | Sadiq Jaffer {Sadiq Jaffer Dblpbfexhedf}; Frank Feng {Frank Feng Dblpdahxajej}; Robin Young {Robin Young Dblpdgxfja}; Srinivasan Keshav {Srinivasan Keshav Dblpfjxhdj}; Anil Madhavapeddy {Anil Madhavapeddy Dblpdcxbfci}
+STACD: STAC Extension with DAGs for Geospatial Data and Algorithm Management | Saharsh Laud; Saurabh Joshi {Saurabh Joshi Dblpbdxeebgyb}; Tarun Mangla {Tarun Mangla Dblpbdgxiaaa}; Abhilash Jindal {Abhilash Jindal Dblpeexbagad}; Aaditeshwar Seth {Aaditeshwar Seth Dblpbdxbcih}
+@talk Spatial Programming for Environmental Monitoring | Josh Millar {Josh Millar Dblpdhcxfgfb}; Ryan Gibb {Ryan Gibb Dblpdgaxeiji}; Roy Ang {Roy Ang Dblpebdxhgjg}; Hamed Haddadi; Anil Madhavapeddy {Anil Madhavapeddy Dblpdcxbfci}
+Yirgacheffe: a declarative approach to geospatial data | Michael Dales {Michael Dales Dblpbifxhehd}; Alison Eyres {Alison Eyres Dblpdecxcghh}; Patrick Ferris {Patrick Ferris Dblpcedxbjbh}; Anil Madhavapeddy {Anil Madhavapeddy Dblpdcxbfci}; Francesca A. Ridley; Simon Tarr
+@talk Should we use LLMs to program for the planet? | Jay Torry {Jay Torry Dblpeadxfegi}
+@talk Scaling the Urban Forest: An Integrated Framework for Managing Cities by Fusing Raster and Vector Data | Andrés C. Zúñiga-González; Anil Madhavapeddy {Anil Madhavapeddy Dblpdcxbfci}; Ronita Bardhan {Ronita Bardhan Dblpbjaxbege}

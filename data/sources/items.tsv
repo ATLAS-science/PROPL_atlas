@@ -1,0 +1,42 @@
+# One row per programme item of PROPL. Read by tools/import_items.py.
+year	kind	title	people	source
+2024	session	Organizers		https://popl24.sigplan.org/home/propl-2024
+2024	talk	Organizing committee	Anil Madhavapeddy [organizer]#32/1528;Dominic Orchard [organizer]#12/7603	https://popl24.sigplan.org/home/propl-2024
+2024	session	Programme		https://popl24.sigplan.org/home/propl-2024
+2024	keynote	Setting the stage for AI for biodiversity	Drew Purves#196/6421	https://popl24.sigplan.org/home/propl-2024
+2024	keynote	Building Open Source Software for Climate Change Research - Lessons Learned from Mimi.jl	Lisa Rennels#328/3385	https://popl24.sigplan.org/home/propl-2024
+2024	talk	The programming challenges of climate data analysis	Ezequiel Cimadevilla#405/2294	https://popl24.sigplan.org/home/propl-2024
+2024	talk	Categorical Composition of Discrete Exterior Calculus Climate Models	Luke Morris#367/5748;George Rauta#415/1782;James Fairbanks#	https://popl24.sigplan.org/home/propl-2024
+2024	talk	Formal Methods to Save the Earth	Hongyi Huang#198/3333;Jialin Li#;Umang Mathur#137/7835	https://popl24.sigplan.org/home/propl-2024
+2024	talk	Kepler Watt Store: Kepler Software Watt Watcher Store	Parul Singh#151/8397;Huamin Chen#80/5130;Christophe Laprun#13/1137	https://popl24.sigplan.org/home/propl-2024
+2024	talk	Assessing the availability, reproducibility and reuseability of research software	Vashti Galpin#g/VashtiCGalpin	https://popl24.sigplan.org/home/propl-2024
+2024	talk	Fluid: towards transparent, self-explanatory research outputs	Joe Bond#;Cristina David#01/3840;Minh Nguyen#83/2833;Roly Perera#27/2651	https://popl24.sigplan.org/home/propl-2024
+2024	talk	Toward a Live, Rich, Composable, and Collaborative Planetary Compute Engine	Alexander Bandukwala#;Andrew Blinn#295/3328;Cyrus Omar#21/4362	https://popl24.sigplan.org/home/propl-2024
+2024	panel	Discussion on multidisciplinary PROPL work	Patrick Ferris#243/1917;Michael Dales#185/7473	https://popl24.sigplan.org/home/propl-2024
+2024	talk	Scalable agent-based models for optimized policy design: applications to the economics of biodiversity and carbon	Sharan Agrawal#228/6728	https://popl24.sigplan.org/home/propl-2024
+2024	talk	Can computer science help climate policy making?	Nicola Botta#135/1604;Patrik Jansson#98/4178	https://popl24.sigplan.org/home/propl-2024
+2024	panel	How can the CS/PL community help address the current planetary crises?	Dominic Orchard#12/7603;Anil Madhavapeddy#32/1528	https://popl24.sigplan.org/home/propl-2024
+2025	session	Organizers		https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	talk	Organizing committee	Anil Madhavapeddy [organizer]#32/1528;Dominic Orchard [organizer]#12/7603	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	session	Programme		https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	talk	Programming Opportunities for the Global Biodiversity Observation Network	Jean-Michel Lord#;Jamie M. Kass#;Andrew Gonzalez#346/7795;Michael Dales#185/7473;Anil Madhavapeddy#32/1528	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	paper	Bridging Disciplinary Gaps in Climate Research Through Programming Accessibility and Interdisciplinary Collaboration	Cristian Urlea#236/4917;Ana Denisa Urlea#;Wim Vanderbauwhede#11/2815;Adriana Laura Voinea#384/2357;Syed Waqar Nabi#22/6822	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	talk	Precision Action Towards Climate and Health (PATCH)	Angela Chaudhuri#;Nitish Kumar Venkatesan#;Prerakkumar Mukeshkumar Shah#;Sabhimanvi Dua#	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	paper	GPU-accelerated Hydrology Algorithms for On-prem Computation: Flow accumulation, Drainage lines, Watershed delineation, Runoff simulation	Rahul Kumar#92/5081-2;Vatsal Jingar#384/2790;Abhilash Jindal#44/10603;Aaditeshwar Seth#13/1287	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	talk	Authoring Tools for Transparent Climate Reporting	Roly Perera#27/2651;Joe Bond#;Cristina David#01/3840;Andrew McNutt#;Alfonso Piscitelli#377/6421	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	talk	What we talk about when we talk about scientific programming	Patrick Ferris#243/1917	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	paper	A FAIR Case for a Live Computational Commons	Cyrus Omar#21/4362;Michael Coblenz#74/3855;Anil Madhavapeddy#32/1528	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	paper	Towards Modelling and Verification of Coupler Behaviour in Climate Models	Chinmayi Prabhu Baramashetru#321/5982;Dominic Orchard#12/7603	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	talk	Challenges in Practice: Building a Usable Library for Planetary-Scale Embeddings	Sadiq Jaffer#154/7435;Frank Feng#307/0949;Robin Young#36/590;Srinivasan Keshav#59/739;Anil Madhavapeddy#32/1528	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	paper	STACD: STAC Extension with DAGs for Geospatial Data and Algorithm Management	Saharsh Laud#;Saurabh Joshi#13/4416-1;Tarun Mangla#136/8000;Abhilash Jindal#44/10603;Aaditeshwar Seth#13/1287	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	talk	Spatial Programming for Environmental Monitoring	Josh Millar#372/5651;Ryan Gibb#360/4898;Roy Ang#413/7696;Hamed Haddadi#;Anil Madhavapeddy#32/1528	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	paper	Yirgacheffe: a declarative approach to geospatial data	Michael Dales#185/7473;Alison Eyres#342/2677;Patrick Ferris#243/1917;Anil Madhavapeddy#32/1528;Francesca A. Ridley#;Simon Tarr#	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	talk	Should we use LLMs to program for the planet?	Jay Torry#403/5468	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2025	talk	Scaling the Urban Forest: An Integrated Framework for Managing Cities by Fusing Raster and Vector Data	Andrés C. Zúñiga-González#;Anil Madhavapeddy#32/1528;Ronita Bardhan#190/1464	https://conf.researchr.org/home/icfp-splash-2025/propl-2025
+2026	session	Organizers		https://pldi26.sigplan.org/home/propl-2026
+2026	talk	Organizing committee	Anil Madhavapeddy [organizer]#32/1528;Cyrus Omar [organizer]#21/4362;Dominic Orchard [organizer]#12/7603;KC Sivaramakrishnan [organizer]#	https://pldi26.sigplan.org/home/propl-2026
+2026	session	Programme		https://pldi26.sigplan.org/home/propl-2026
+2026	talk	Marrying engineering rigor & scientific rigor for the planet	Deepak Cherian#54/2320	https://pldi26.sigplan.org/home/propl-2026
+2026	talk	A Compiler-First Planetary Compute Engine: Automatic differentiable and performance portable Earth System Modeling	William S. Moses#183/6515;Gong Cheng#;Valentin Churavy#183/6106;Maximilian Gelbrecht#327/9106;Milan Klower#325/4495;Joseph Kump#260/0513;Mathieu Morlighem#228/0464;Sarah Williamson#352/4775;Dhruv Apte#;Paul Berg#92/3218;Mosè Giordano#232/3945;Chris Hill#50/6286;Nora Loose#319/2485;Alexis Montoison#250/3038;Sri Hari Krishna Narayanan#60/858;Avik Pal#230/3687;Michel Schanen#30/8770;Simone Silvestri#02/6688;Greg Wagner#;Patrick Heimbach#50/4792	https://pldi26.sigplan.org/home/propl-2026
+2026	talk	Mind the Gap: General-Purpose Programming Languages Impede Scientific Model Development and Communication	Dominic Orchard#12/7603	https://pldi26.sigplan.org/home/propl-2026
+2026	talk	The Basic Model Interface (BMI)	Mark D. Piper#149/2602;Eric W. H. Hutton#77/10394;Gregory E. Tucker#19/11019	https://pldi26.sigplan.org/home/propl-2026
