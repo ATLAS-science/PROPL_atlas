@@ -1,0 +1,11 @@
+# PROPL 2026 (3rd PROPL), held with PLDI 2026
+# source: https://pldi26.sigplan.org/home/propl-2026 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Anil Madhavapeddy {Anil Madhavapeddy Dblpdcxbfci} [organizer]; Cyrus Omar {Cyrus Omar Dblpcbxedgc} [organizer]; Dominic Orchard {Dominic Orchard Dblpbcxhgad} [organizer]; KC Sivaramakrishnan [organizer]
+@session Programme | 
+@talk Marrying engineering rigor & scientific rigor for the planet | Deepak Cherian {Deepak Cherian Dblpfexcdca}
+@talk A Compiler-First Planetary Compute Engine: Automatic differentiable and performance portable Earth System Modeling | William S. Moses {William S. Moses Dblpbidxgfbf}; Gong Cheng; Valentin Churavy {Valentin Churavy Dblpbidxgbag}; Maximilian Gelbrecht {Maximilian Gelbrecht Dblpdchxjbag}; Milan Klower {Milan Klower Dblpdcfxeejf}; Joseph Kump {Joseph Kump Dblpcgaxafbd}; Mathieu Morlighem {Mathieu Morlighem Dblpccixaege}; Sarah Williamson {Sarah Williamson Dblpdfcxehhf}; Dhruv Apte; Paul Berg {Paul Berg Dblpjcxdcbi}; Mosè Giordano {Mosè Giordano Dblpcdcxdjef}; Chris Hill {Chris Hill Dblpfaxgcig}; Nora Loose {Nora Loose Dblpdbjxceif}; Alexis Montoison {Alexis Montoison Dblpcfaxdadi}; Sri Hari Krishna Narayanan {Sri Hari Krishna Narayanan Dblpgaxifi}; Avik Pal {Avik Pal Dblpcdaxdgih}; Michel Schanen {Michel Schanen Dblpdaxihha}; Simone Silvestri {Simone Silvestri Dblpacxggii}; Greg Wagner; Patrick Heimbach {Patrick Heimbach Dblpfaxehjc}
+@talk Mind the Gap: General-Purpose Programming Languages Impede Scientific Model Development and Communication | Dominic Orchard {Dominic Orchard Dblpbcxhgad}
+@talk The Basic Model Interface (BMI) | Mark D. Piper {Mark D. Piper Dblpbejxcgac}; Eric W. H. Hutton {Eric W. H. Hutton Dblphhxbadje}; Gregory E. Tucker {Gregory E. Tucker Dblpbjxbbabj}

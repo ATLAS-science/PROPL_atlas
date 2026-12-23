@@ -1,0 +1,20 @@
+# PROPL 2024 (1st PROPL), held with POPL 2024
+# source: https://popl24.sigplan.org/home/propl-2024 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Anil Madhavapeddy {Anil Madhavapeddy Dblpdcxbfci} [organizer]; Dominic Orchard {Dominic Orchard Dblpbcxhgad} [organizer]
+@session Programme | 
+@keynote Setting the stage for AI for biodiversity | Drew Purves {Drew Purves Dblpbjgxgecb}
+@keynote Building Open Source Software for Climate Change Research - Lessons Learned from Mimi.jl | Lisa Rennels {Lisa Rennels Dblpdcixddif}
+@talk The programming challenges of climate data analysis | Ezequiel Cimadevilla {Ezequiel Cimadevilla Dblpeafxccje}
+@talk Categorical Composition of Discrete Exterior Calculus Climate Models | Luke Morris {Luke Morris Dblpdghxfhei}; George Rauta {George Rauta Dblpebfxbhic}; James Fairbanks
+@talk Formal Methods to Save the Earth | Hongyi Huang {Hongyi Huang Dblpbjixdddd}; Jialin Li; Umang Mathur {Umang Mathur Dblpbdhxhidf}
+@talk Kepler Watt Store: Kepler Software Watt Watcher Store | Parul Singh {Parul Singh Dblpbfbxidjh}; Huamin Chen {Huamin Chen Dblpiaxfbda}; Christophe Laprun {Christophe Laprun Dblpbdxbbdh}
+@talk Assessing the availability, reproducibility and reuseability of research software | Vashti Galpin {Vashti Galpin Dblpgxvashticgalpin}
+@talk Fluid: towards transparent, self-explanatory research outputs | Joe Bond; Cristina David {Cristina David Dblpabxdiea}; Minh Nguyen {Minh Nguyen Dblpidxcidd}; Roly Perera {Roly Perera Dblpchxcgfb}
+@talk Toward a Live, Rich, Composable, and Collaborative Planetary Compute Engine | Alexander Bandukwala; Andrew Blinn {Andrew Blinn Dblpcjfxddci}; Cyrus Omar {Cyrus Omar Dblpcbxedgc}
+@panel Discussion on multidisciplinary PROPL work | Patrick Ferris {Patrick Ferris Dblpcedxbjbh}; Michael Dales {Michael Dales Dblpbifxhehd}
+@talk Scalable agent-based models for optimized policy design: applications to the economics of biodiversity and carbon | Sharan Agrawal {Sharan Agrawal Dblpccixghci}
+@talk Can computer science help climate policy making? | Nicola Botta {Nicola Botta Dblpbdfxbgae}; Patrik Jansson {Patrik Jansson Dblpjixebhi}
+@panel How can the CS/PL community help address the current planetary crises? | Dominic Orchard {Dominic Orchard Dblpbcxhgad}; Anil Madhavapeddy {Anil Madhavapeddy Dblpdcxbfci}

@@ -1,0 +1,41 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,propl2024.txt
+1,2024,talk,Organizing committee,Anil Madhavapeddy (organizer); Dominic Orchard (organizer),Organizers,,propl2024.txt
+1,2024,session,Programme,,,,propl2024.txt
+1,2024,keynote,Setting the stage for AI for biodiversity,Drew Purves,Programme,,propl2024.txt
+1,2024,keynote,Building Open Source Software for Climate Change Research - Lessons Learned from Mimi.jl,Lisa Rennels,Programme,,propl2024.txt
+1,2024,talk,The programming challenges of climate data analysis,Ezequiel Cimadevilla,Programme,,propl2024.txt
+1,2024,talk,Categorical Composition of Discrete Exterior Calculus Climate Models,Luke Morris; George Rauta; James Fairbanks,Programme,,propl2024.txt
+1,2024,talk,Formal Methods to Save the Earth,Hongyi Huang; Jialin Li; Umang Mathur,Programme,,propl2024.txt
+1,2024,talk,Kepler Watt Store: Kepler Software Watt Watcher Store,Parul Singh; Huamin Chen; Christophe Laprun,Programme,,propl2024.txt
+1,2024,talk,"Assessing the availability, reproducibility and reuseability of research software",Vashti Galpin,Programme,,propl2024.txt
+1,2024,talk,"Fluid: towards transparent, self-explanatory research outputs",Joe Bond; Cristina David; Minh Nguyen; Roly Perera,Programme,,propl2024.txt
+1,2024,talk,"Toward a Live, Rich, Composable, and Collaborative Planetary Compute Engine",Alexander Bandukwala; Andrew Blinn; Cyrus Omar,Programme,,propl2024.txt
+1,2024,panel,Discussion on multidisciplinary PROPL work,Patrick Ferris; Michael Dales,Programme,,propl2024.txt
+1,2024,talk,Scalable agent-based models for optimized policy design: applications to the economics of biodiversity and carbon,Sharan Agrawal,Programme,,propl2024.txt
+1,2024,talk,Can computer science help climate policy making?,Nicola Botta; Patrik Jansson,Programme,,propl2024.txt
+1,2024,panel,How can the CS/PL community help address the current planetary crises?,Dominic Orchard; Anil Madhavapeddy,Programme,,propl2024.txt
+2,2025,session,Organizers,,,,propl2025.txt
+2,2025,talk,Organizing committee,Anil Madhavapeddy (organizer); Dominic Orchard (organizer),Organizers,,propl2025.txt
+2,2025,session,Programme,,,,propl2025.txt
+2,2025,talk,Programming Opportunities for the Global Biodiversity Observation Network,Jean-Michel Lord; Jamie M. Kass; Andrew Gonzalez; Michael Dales; Anil Madhavapeddy,Programme,,propl2025.txt
+2,2025,paper,Bridging Disciplinary Gaps in Climate Research Through Programming Accessibility and Interdisciplinary Collaboration,Cristian Urlea; Ana Denisa Urlea; Wim Vanderbauwhede; Adriana Laura Voinea; Syed Waqar Nabi,Programme,,propl2025.txt
+2,2025,talk,Precision Action Towards Climate and Health (PATCH),Angela Chaudhuri; Nitish Kumar Venkatesan; Prerakkumar Mukeshkumar Shah; Sabhimanvi Dua,Programme,,propl2025.txt
+2,2025,paper,"GPU-accelerated Hydrology Algorithms for On-prem Computation: Flow accumulation, Drainage lines, Watershed delineation, Runoff simulation",Rahul Kumar; Vatsal Jingar; Abhilash Jindal; Aaditeshwar Seth,Programme,,propl2025.txt
+2,2025,talk,Authoring Tools for Transparent Climate Reporting,Roly Perera; Joe Bond; Cristina David; Andrew McNutt; Alfonso Piscitelli,Programme,,propl2025.txt
+2,2025,talk,What we talk about when we talk about scientific programming,Patrick Ferris,Programme,,propl2025.txt
+2,2025,paper,A FAIR Case for a Live Computational Commons,Cyrus Omar; Michael Coblenz; Anil Madhavapeddy,Programme,,propl2025.txt
+2,2025,paper,Towards Modelling and Verification of Coupler Behaviour in Climate Models,Chinmayi Prabhu Baramashetru; Dominic Orchard,Programme,,propl2025.txt
+2,2025,talk,Challenges in Practice: Building a Usable Library for Planetary-Scale Embeddings,Sadiq Jaffer; Frank Feng; Robin Young; Srinivasan Keshav; Anil Madhavapeddy,Programme,,propl2025.txt
+2,2025,paper,STACD: STAC Extension with DAGs for Geospatial Data and Algorithm Management,Saharsh Laud; Saurabh Joshi; Tarun Mangla; Abhilash Jindal; Aaditeshwar Seth,Programme,,propl2025.txt
+2,2025,talk,Spatial Programming for Environmental Monitoring,Josh Millar; Ryan Gibb; Roy Ang; Hamed Haddadi; Anil Madhavapeddy,Programme,,propl2025.txt
+2,2025,paper,Yirgacheffe: a declarative approach to geospatial data,Michael Dales; Alison Eyres; Patrick Ferris; Anil Madhavapeddy; Francesca A. Ridley; Simon Tarr,Programme,,propl2025.txt
+2,2025,talk,Should we use LLMs to program for the planet?,Jay Torry,Programme,,propl2025.txt
+2,2025,talk,Scaling the Urban Forest: An Integrated Framework for Managing Cities by Fusing Raster and Vector Data,Andrés C. Zúñiga-González; Anil Madhavapeddy; Ronita Bardhan,Programme,,propl2025.txt
+3,2026,session,Organizers,,,,propl2026.txt
+3,2026,talk,Organizing committee,Anil Madhavapeddy (organizer); Cyrus Omar (organizer); Dominic Orchard (organizer); KC Sivaramakrishnan (organizer),Organizers,,propl2026.txt
+3,2026,session,Programme,,,,propl2026.txt
+3,2026,talk,Marrying engineering rigor & scientific rigor for the planet,Deepak Cherian,Programme,,propl2026.txt
+3,2026,talk,A Compiler-First Planetary Compute Engine: Automatic differentiable and performance portable Earth System Modeling,William S. Moses; Gong Cheng; Valentin Churavy; Maximilian Gelbrecht; Milan Klower; Joseph Kump; Mathieu Morlighem; Sarah Williamson; Dhruv Apte; Paul Berg; Mosè Giordano; Chris Hill; Nora Loose; Alexis Montoison; Sri Hari Krishna Narayanan; Avik Pal; Michel Schanen; Simone Silvestri; Greg Wagner; Patrick Heimbach,Programme,,propl2026.txt
+3,2026,talk,Mind the Gap: General-Purpose Programming Languages Impede Scientific Model Development and Communication,Dominic Orchard,Programme,,propl2026.txt
+3,2026,talk,The Basic Model Interface (BMI),Mark D. Piper; Eric W. H. Hutton; Gregory E. Tucker,Programme,,propl2026.txt

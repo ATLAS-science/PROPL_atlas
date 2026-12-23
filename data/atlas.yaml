@@ -1,0 +1,22 @@
+# Settings of the PROPL atlas. Read by tools/build_atlas.py.
+id: propl
+short: "PROPL"
+name: "Workshop on Programming for the Planet"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PROPL_atlas
+site: https://atlas-science.github.io/PROPL_atlas/
+intro: >-
+  Every circle is a person who took part in PROPL, the Workshop on Programming for the Planet:
+  a workshop on programs that help to study the climate and nature.
+  It met with POPL in 2024, with ICFP and SPLASH in 2025, and with PLDI in 2026.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://popl24.sigplan.org/home/propl-2024, https://conf.researchr.org/home/icfp-splash-2025/propl-2025, https://pldi26.sigplan.org/home/propl-2026).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.
